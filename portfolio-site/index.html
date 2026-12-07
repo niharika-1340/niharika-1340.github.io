@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Niharika Pant — Robotics</title>
+<meta name="description" content="Niharika Pant — robotics researcher at Carnegie Mellon working on assistive manipulation, teleoperation and humanoid hardware.">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.mode=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#home" class="brand"><span class="mono">NP</span>Niharika Pant</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span></button>
+    <nav class="links" id="links">
+      <a href="#home">Home</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <a href="resume.html" class="cta">Resume</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to dark mode">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HOME / HERO ================= -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <h1 class="hello">Hi, I'm <span class="name">Niharika</span></h1>
+      <p class="role">I'm <span id="article">an</span> <b id="role">assistive robotics researcher</b><span class="caret" aria-hidden="true"></span></p>
+      <p class="bio">
+        Graduate researcher in CMU's <strong>Robotic Caregiving and Human Interaction Lab</strong>, building
+        assistive robots that can help people with everyday manipulation, like picking groceries off a shelf
+        with a wheelchair-mounted arm. Before CMU I spent four and a half years at
+        <strong>Hanson Robotics</strong>, engineering the faces of humanoids like Sophia, Grace and Mika.
+      </p>
+      <ul class="edu">
+        <li><span>Master's</span>Carnegie Mellon University · MS Mechanical Engineering, Research (2027)</li>
+        <li><span>Bachelor's</span>City University of Hong Kong · BEng Mechanical Engineering (2022)</li>
+      </ul>
+      <div class="hero-actions">
+        <a href="#research" class="btn solid">See my work →</a>
+        <a href="resume.html" class="btn ghost">Resume</a>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/niharika-pant/" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4V9.5Z"/></svg>
+          </a>
+          <a href="https://github.com/niharika-1340" aria-label="GitHub" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+          </a>
+          <a href="mailto:npant2@andrew.cmu.edu" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="portrait">
+      <div class="disc">
+        <!-- Illustration shows until you add assets/img/headshot.jpg -->
+        <svg class="ill" viewBox="0 0 400 400" aria-hidden="true">
+          <path class="thin" d="M40 300h320M40 330h320"/>
+          <rect class="f-card" x="232" y="250" width="110" height="80" rx="4"/>
+          <path d="M232 290h110"/>
+          <rect class="f-pear" x="252" y="222" width="28" height="28" rx="3"/>
+          <rect class="f-sea" x="296" y="210" width="26" height="40" rx="3"/>
+          <rect class="f-bg" x="72" y="292" width="96" height="26" rx="6"/>
+          <circle class="f-iris" cx="120" cy="280" r="22"/>
+          <path d="M120 280 L152 176" stroke-width="20" stroke="var(--ink)"/>
+          <path d="M120 280 L152 176" stroke-width="14" class="arm" style="stroke:var(--iris-fill)"/>
+          <circle class="f-card" cx="152" cy="176" r="15"/>
+          <path d="M152 176 L246 150" stroke-width="18" stroke="var(--ink)"/>
+          <path d="M152 176 L246 150" stroke-width="12" style="stroke:var(--iris-fill)"/>
+          <circle class="f-card" cx="246" cy="150" r="12"/>
+          <path d="M246 150 L270 186"/>
+          <path d="M260 186 h20 M260 186 v20 M280 186 v20" stroke-width="3"/>
+          <path class="dash" d="M270 210 Q 268 216 266 222"/>
+          <circle class="f-pear" cx="330" cy="80" r="5" stroke="none"/>
+          <circle class="f-sea" cx="70" cy="110" r="4" stroke="none"/>
+        </svg>
+        <img src="assets/img/headshot.jpg" alt="Niharika Pant" onerror="this.remove()">
+      </div>
+      <div class="tag"><b><i></i>RCHI Lab</b>Carnegie Mellon University</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESEARCH (single featured project) ================= -->
+<section class="band alt" id="research">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <h2><span class="spark"></span>Current research</h2>
+        <p>What I'm working on now at the Robotic Caregiving and Human Interaction Lab, advised by Prof. Zackory Erickson and Prof. Aviral Kumar.</p>
+      </div>
+    </div>
+    <article class="slide feature reveal">
+        <div class="media">
+          <svg class="ill" viewBox="0 0 400 320" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <rect class="f-bg" x="0" y="0" width="400" height="320" stroke="none"/>
+            <rect class="f-card" x="236" y="40" width="130" height="250" rx="4"/>
+            <path d="M236 110h130M236 180h130M236 250h130"/>
+            <rect class="f-pear" x="252" y="80" width="26" height="30" rx="3"/>
+            <rect class="f-sea" x="290" y="72" width="22" height="38" rx="3"/>
+            <rect class="f-iris" x="324" y="150" width="28" height="30" rx="3"/>
+            <rect class="f-sea" x="256" y="214" width="34" height="36" rx="3"/>
+            <circle class="f-card" cx="78" cy="262" r="30"/><circle cx="78" cy="262" r="8"/>
+            <circle class="f-card" cx="160" cy="276" r="16"/>
+            <path d="M48 222h120v-20M58 222 v-70 h60"/>
+            <path d="M140 200 L162 130 L226 150" stroke-width="11" stroke="var(--ink)"/>
+            <path d="M140 200 L162 130 L226 150" stroke-width="6" style="stroke:var(--iris-fill)"/>
+            <path d="M226 150 l14 4 M240 146 v16"/>
+            <path class="dash" d="M100 60 q 80 -30 150 10"/>
+            <rect class="f-card" x="52" y="40" width="92" height="40" rx="10"/>
+            <text x="98" y="65" text-anchor="middle" style="font:600 13px Helvetica Neue,Helvetica,Arial,sans-serif;fill:var(--ink);stroke:none">VLM → π0.5</text>
+          </svg>
+          <img src="assets/img/assistive-arm.jpg" alt="Wheelchair-mounted Kinova arm picking from a shelf" onerror="this.remove()">
+        </div>
+        <div class="body">
+          <span class="kicker">Assistive manipulation · Jan 2026 – present</span>
+          <h3>Hierarchical control for a wheelchair-mounted arm</h3>
+          <p>A two-level system for assistive grasping: a high-level vision-language model chooses the grasp strategy, and a low-level policy, fine-tuned from π0.5 on top of an ACT baseline, moves the arm.</p>
+          <ul>
+            <li>Built and configured teleoperated rigs, including wheelchair-mounted manipulators, for data collection and policy evaluation.</li>
+            <li>Designed standardized data-collection pipelines and a physical mock-shelf testbed for validating grasp strategies.</li>
+            <li>Compared camera rig configurations to isolate their effect on policy failure modes.</li>
+            <li>Benchmarking general-purpose VLMs (GPT, Claude, Gemini) on grasp reasoning over shelf imagery, and training human-in-the-loop imitation learning policies building on RaC and HG-DAgger.</li>
+          </ul>
+          <div class="chips"><span class="chip">π0.5</span><span class="chip">ACT</span><span class="chip">Teleoperation</span><span class="chip">Imitation learning</span><span class="chip">VLMs</span></div>
+        </div>
+      </article>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="band" id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <h2><span class="spark"></span>Projects</h2>
+        <p>Research, industry, coursework and team builds, from a robot-learning paper to humanoid faces and a lunar rover.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects by skill"></div>
+    </div>
+
+    <div class="grid" id="projGrid">
+      <article class="proj reveal" data-skills="learning">
+        <div class="thumb">
+          <svg class="ill" viewBox="0 0 400 320" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <rect class="f-bg" x="0" y="0" width="400" height="320" stroke="none"/>
+            <rect class="f-card" x="70" y="40" width="200" height="250" rx="8"/>
+            <path class="thin" d="M96 80h148M96 100h148M96 120h110"/>
+            <path d="M96 240 h148 M96 240 V150"/>
+            <path d="M96 230 C 120 200, 140 170, 170 165 S 220 158, 244 156" style="stroke:var(--iris)" stroke-width="3"/>
+            <circle class="f-pear" cx="130" cy="192" r="5"/><circle class="f-pear" cx="170" cy="165" r="5"/><circle class="f-pear" cx="220" cy="158" r="5"/>
+            <rect class="f-iris" x="230" y="200" width="120" height="70" rx="10"/>
+            <text x="290" y="232" text-anchor="middle" style="font:600 14px Helvetica Neue,Helvetica,Arial,sans-serif;fill:#14162e;stroke:none">RSS 2026</text>
+            <text x="290" y="252" text-anchor="middle" style="font:500 12px Helvetica Neue,Helvetica,Arial,sans-serif;fill:#14162e;stroke:none">RL4VLA Workshop</text>
+          </svg>
+          <img src="assets/img/paper.jpg" alt="" onerror="this.remove()">
+        </div>
+        <div class="txt">
+          <span class="meta">Publication · RL4VLA Workshop, RSS 2026</span>
+          <h3>Adaptation of Generalist Robot Policies with Minimal Data</h3>
+          <p>S. Kowshik, S. Venkataraman, L. Wang, <b>N. Pant</b>, M. Simchowitz, A. Kumar. Adapting generalist robot policies to new settings with only a small amount of data.</p>
+          <div class="chips"><span class="chip">VLA policies</span><span class="chip">Fine-tuning</span><span class="chip">LoRA</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-skills="mech fab">
+        <div class="thumb">
+          <svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect class="f-bg" width="320" height="200" stroke="none"/>
+            <ellipse class="f-card" cx="160" cy="104" rx="58" ry="74"/>
+            <circle class="f-ink" cx="138" cy="92" r="6"/><circle class="f-ink" cx="182" cy="92" r="6"/>
+            <path d="M138 134 q22 16 44 0" style="stroke:var(--iris)" stroke-width="3"/>
+            <path class="dash" d="M102 92 h-40 M218 92 h40 M160 178 v18"/>
+            <circle class="f-pear" cx="58" cy="92" r="7"/><circle class="f-pear" cx="262" cy="92" r="7"/><circle class="f-sea" cx="160" cy="194" r="6"/>
+          </svg>
+          <img src="assets/img/humanoid-face.jpg" alt="" onerror="this.remove()">
+        </div>
+        <div class="txt">
+          <span class="meta">Hanson Robotics · 2022 – 2025</span>
+          <h3>Expressive humanoid faces</h3>
+          <p>Engineered actuated facial systems with proprietary silicone skins for robots including Sophia, Grace and Mika, defining range-of-motion limits, multi-servo coordination and viseme calibration.</p>
+          <div class="chips"><span class="chip">Servos</span><span class="chip">Silicone casting</span><span class="chip">Calibration</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-skills="mech fab">
+        <div class="thumb">
+          <svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect class="f-bg" width="320" height="200" stroke="none"/>
+            <path class="thin" d="M0 160 q80 -14 160 0 t160 0"/>
+            <rect class="f-iris" x="96" y="72" width="128" height="46" rx="8"/>
+            <path d="M170 72 l26 -30 l22 8"/><rect class="f-pear" x="208" y="44" width="30" height="18" rx="3"/>
+            <rect class="f-card" x="76" y="116" width="168" height="40" rx="20"/>
+            <circle cx="98" cy="136" r="10"/><circle cx="222" cy="136" r="10"/><circle cx="140" cy="136" r="6"/><circle cx="180" cy="136" r="6"/>
+            <circle class="f-pear" cx="270" cy="40" r="10" stroke="none"/>
+          </svg>
+          <img src="assets/img/lunabotics.jpg" alt="" onerror="this.remove()">
+        </div>
+        <div class="txt">
+          <span class="meta">CMU Lunabotics · Team Moon Miners</span>
+          <h3>Track mobility for a lunar excavation rover</h3>
+          <p>Designed and prototyped a track drive from sheet metal, COTS parts and 3D-printed tracks and sprockets, plus test rigs for traction, slip, drawbar pull and payload. The team won Best Presentation and Demonstration.</p>
+          <div class="chips"><span class="chip">Mobility</span><span class="chip">Test rigs</span><span class="chip">Sheet metal</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-skills="mech fab">
+        <div class="thumb">
+          <svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect class="f-bg" width="320" height="200" stroke="none"/>
+            <rect class="f-card" x="70" y="40" width="80" height="112" rx="40"/>
+            <path d="M84 80 h52 M84 100 h52 M84 120 h52" class="thin" style="opacity:.6"/>
+            <rect class="f-iris" x="94" y="146" width="32" height="20" rx="4"/>
+            <path d="M150 96 h40"/>
+            <rect class="f-card" x="190" y="62" width="70" height="64" rx="10"/>
+            <circle class="f-sea" cx="225" cy="94" r="20"/><circle class="f-ink" cx="225" cy="94" r="8"/>
+            <path class="dash" d="M260 80 l40 -24 M260 108 l40 24"/>
+          </svg>
+          <img src="assets/img/camera-module.jpg" alt="" onerror="this.remove()">
+        </div>
+        <div class="txt">
+          <span class="meta">Hanson Robotics · 2020 – 2022</span>
+          <h3>Chest camera module and humanoid skulls</h3>
+          <p>Prototyped a chest-mounted camera module to widen a humanoid's visual coverage, optimized skull assemblies, and designed and validated robotic arm components in SolidWorks.</p>
+          <div class="chips"><span class="chip">SolidWorks</span><span class="chip">Prototyping</span><span class="chip">Material testing</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-skills="mech software">
+        <div class="thumb">
+          <svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect class="f-bg" width="320" height="200" stroke="none"/>
+            <circle class="f-card" cx="120" cy="100" r="64"/>
+            <circle cx="120" cy="100" r="50" stroke-dasharray="6 5"/>
+            <ellipse class="f-sea" cx="120" cy="100" rx="40" ry="30"/>
+            <circle class="f-iris" cx="120" cy="100" r="14"/>
+            <rect class="f-card" x="208" y="54" width="82" height="92" rx="10"/>
+            <path d="M224 120 l14 -20 l14 10 l20 -30" style="stroke:var(--iris)" stroke-width="3"/>
+            <path class="dash" d="M184 100 h24"/>
+          </svg>
+          <img src="assets/img/harmonic-drive.jpg" alt="" onerror="this.remove()">
+        </div>
+        <div class="txt">
+          <span class="meta">Aarhus University · Overseas research intern</span>
+          <h3>Harmonic drives and a ROS digital twin</h3>
+          <p>Studied harmonic drive mechanisms for robotic arm actuation under Prof. Xuping Zhang, and co-developed a ROS-based digital twin for object manipulation and bottleneck analysis.</p>
+          <div class="chips"><span class="chip">ROS</span><span class="chip">Actuation</span><span class="chip">Digital twin</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-skills="fab">
+        <div class="thumb">
+          <svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect class="f-bg" width="320" height="200" stroke="none"/>
+            <rect class="f-card" x="50" y="50" width="70" height="100" rx="8"/>
+            <rect class="f-card" x="140" y="50" width="70" height="100" rx="8"/>
+            <rect class="f-iris" x="230" y="50" width="54" height="100" rx="8"/>
+            <path d="M120 100 h20 M210 100 h20"/>
+            <circle class="f-pear" cx="85" cy="82" r="14"/><circle class="f-sea" cx="175" cy="82" r="14"/>
+            <path d="M246 112 l22 -22 m0 14 v-14 h-14" stroke="#14162e" stroke-width="3"/>
+            <path class="thin" d="M66 122 h38 M156 122 h38" style="opacity:.6"/>
+          </svg>
+          <img src="assets/img/head-production.jpg" alt="" onerror="this.remove()">
+        </div>
+        <div class="txt">
+          <span class="meta">Hanson Robotics · Production</span>
+          <h3>Head production and calibration workflow</h3>
+          <p>Reworked how humanoid heads were built and calibrated, raising throughput by about 60% and making QC more consistent, and wrote the assembly, calibration and test docs used to train engineers and technicians.</p>
+          <div class="chips"><span class="chip">QC protocols</span><span class="chip">Documentation</span><span class="chip">Failure analysis</span></div>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-skills="mech fab">
+        <div class="thumb">
+          <svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect class="f-bg" width="320" height="200" stroke="none"/>
+            <path class="f-card" d="M160 24 c22 22 26 56 22 100 h-44 c-4 -44 0 -78 22 -100z"/>
+            <circle class="f-sea" cx="160" cy="70" r="10"/>
+            <path class="f-iris" d="M138 104 l-22 30 h22z M182 104 l22 30 h-22z"/>
+            <rect class="f-ink" x="146" y="124" width="28" height="12" rx="3"/>
+            <path class="dash" d="M150 146 l-6 26 M160 146 v30 M170 146 l6 26"/>
+            <circle class="f-pear" cx="70" cy="50" r="5" stroke="none"/><circle class="f-pear" cx="250" cy="70" r="4" stroke="none"/>
+          </svg>
+          <img src="assets/img/rocket.jpg" alt="" onerror="this.remove()">
+        </div>
+        <div class="txt">
+          <span class="meta">CityU Rocket Project Team · Design engineer</span>
+          <h3>EDF rocket subsystems</h3>
+          <p>Designed the housing, fins and landing components for an electric-ducted-fan rocket, and validated 3D-printed parts with stress, drop and strain tests to tune material and print settings.</p>
+          <div class="chips"><span class="chip">AutoCAD</span><span class="chip">3D printing</span><span class="chip">Testing</span></div>
+        </div>
+      </article>
+      <article class="proj reveal draft" data-skills="planning software">
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><path class="thin" d="M40 40h240M40 80h240M40 120h240M40 160h240M80 20v160M120 20v160M160 20v160M200 20v160M240 20v160"/><rect class="f-ink" x="120" y="80" width="40" height="40"/><rect class="f-ink" x="200" y="40" width="40" height="40"/><path d="M60 160 L100 120 L100 60 L180 60 L180 140 L260 140 L260 40" style="stroke:var(--iris)" stroke-width="4"/><circle class="f-sea" cx="60" cy="160" r="9"/><circle class="f-pear" cx="260" cy="40" r="9"/></svg></div>
+        <div class="txt">
+          <span class="meta">Robot Planning · CMU</span>
+          <h3>Robot planning project</h3>
+          <p>Course project on motion planning.</p>
+          <span class="draft-note">Placeholder: title, description and photo to come</span>
+        </div>
+      </article>
+
+      <article class="proj reveal draft" data-skills="electronics">
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><rect class="f-sea" x="70" y="50" width="180" height="100" rx="8"/><rect class="f-ink" x="140" y="80" width="40" height="40" rx="3"/><path d="M70 70h-30M70 100h-30M70 130h-30M250 70h30M250 100h30M250 130h30"/><circle class="f-pear" cx="98" cy="78" r="8"/><circle class="f-iris" cx="222" cy="122" r="8"/><path d="M98 78 v40 h42 M180 100 h42 v22" stroke-width="2"/></svg></div>
+        <div class="txt">
+          <span class="meta">Advanced Mechatronic Design · CMU</span>
+          <h3>Mechatronics lab 1</h3>
+          <p>Hands-on lab build for the mechatronics course.</p>
+          <span class="draft-note">Placeholder: title, description and photo to come</span>
+        </div>
+      </article>
+
+      <article class="proj reveal draft" data-skills="electronics">
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><rect class="f-sea" x="70" y="50" width="180" height="100" rx="8"/><rect class="f-ink" x="140" y="80" width="40" height="40" rx="3"/><path d="M70 70h-30M70 100h-30M70 130h-30M250 70h30M250 100h30M250 130h30"/><circle class="f-pear" cx="98" cy="78" r="8"/><circle class="f-iris" cx="222" cy="122" r="8"/><path d="M98 78 v40 h42 M180 100 h42 v22" stroke-width="2"/></svg></div>
+        <div class="txt">
+          <span class="meta">Advanced Mechatronic Design · CMU</span>
+          <h3>Mechatronics lab 2</h3>
+          <p>Hands-on lab build for the mechatronics course.</p>
+          <span class="draft-note">Placeholder: title, description and photo to come</span>
+        </div>
+      </article>
+
+      <article class="proj reveal draft" data-skills="electronics mech">
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><rect class="f-sea" x="70" y="50" width="180" height="100" rx="8"/><rect class="f-ink" x="140" y="80" width="40" height="40" rx="3"/><path d="M70 70h-30M70 100h-30M70 130h-30M250 70h30M250 100h30M250 130h30"/><circle class="f-pear" cx="98" cy="78" r="8"/><circle class="f-iris" cx="222" cy="122" r="8"/><path d="M98 78 v40 h42 M180 100 h42 v22" stroke-width="2"/></svg></div>
+        <div class="txt">
+          <span class="meta">Advanced Mechatronic Design · CMU · Team</span>
+          <h3>Mechatronics final project</h3>
+          <p>Semester-long group build for the mechatronics course.</p>
+          <span class="draft-note">Placeholder: title, description and photo to come</span>
+        </div>
+      </article>
+
+      <article class="proj reveal draft" data-skills="controls">
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><path d="M40 160 h250 M40 160 V30"/><path class="dash" d="M40 80 h250"/><path d="M40 160 C 70 160, 80 40, 110 50 S 150 100, 170 82 S 220 76, 290 80" style="stroke:var(--iris)" stroke-width="3"/><circle class="f-pear" cx="110" cy="50" r="6"/><rect class="f-card" x="200" y="110" width="80" height="36" rx="8"/><text x="240" y="133" text-anchor="middle" style="font:600 13px Helvetica Neue,Helvetica,Arial,sans-serif;fill:var(--ink);stroke:none">ẋ = Ax + Bu</text></svg></div>
+        <div class="txt">
+          <span class="meta">Modern Control Theory · CMU</span>
+          <h3>Control project 1</h3>
+          <p>Controller design and analysis project.</p>
+          <span class="draft-note">Placeholder: title, description and photo to come</span>
+        </div>
+      </article>
+
+      <article class="proj reveal draft" data-skills="controls">
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><path d="M40 160 h250 M40 160 V30"/><path class="dash" d="M40 80 h250"/><path d="M40 160 C 70 160, 80 40, 110 50 S 150 100, 170 82 S 220 76, 290 80" style="stroke:var(--iris)" stroke-width="3"/><circle class="f-pear" cx="110" cy="50" r="6"/><rect class="f-card" x="200" y="110" width="80" height="36" rx="8"/><text x="240" y="133" text-anchor="middle" style="font:600 13px Helvetica Neue,Helvetica,Arial,sans-serif;fill:var(--ink);stroke:none">ẋ = Ax + Bu</text></svg></div>
+        <div class="txt">
+          <span class="meta">Modern Control Theory · CMU</span>
+          <h3>Control project 2</h3>
+          <p>Controller design and analysis project.</p>
+          <span class="draft-note">Placeholder: title, description and photo to come</span>
+        </div>
+      </article>
+
+      <article class="proj reveal draft" data-skills="controls">
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><path d="M40 160 h250 M40 160 V30"/><path class="dash" d="M40 80 h250"/><path d="M40 160 C 70 160, 80 40, 110 50 S 150 100, 170 82 S 220 76, 290 80" style="stroke:var(--iris)" stroke-width="3"/><circle class="f-pear" cx="110" cy="50" r="6"/><rect class="f-card" x="200" y="110" width="80" height="36" rx="8"/><text x="240" y="133" text-anchor="middle" style="font:600 13px Helvetica Neue,Helvetica,Arial,sans-serif;fill:var(--ink);stroke:none">ẋ = Ax + Bu</text></svg></div>
+        <div class="txt">
+          <span class="meta">Modern Control Theory · CMU</span>
+          <h3>Control project 3</h3>
+          <p>Controller design and analysis project.</p>
+          <span class="draft-note">Placeholder: title, description and photo to come</span>
+        </div>
+      </article>
+
+      <article class="proj reveal draft" data-skills="software">
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><rect class="f-card" x="60" y="36" width="200" height="130" rx="10"/><path d="M60 60h200"/><circle class="f-iris" cx="76" cy="48" r="4" stroke="none"/><circle class="f-pear" cx="90" cy="48" r="4" stroke="none"/><circle class="f-sea" cx="104" cy="48" r="4" stroke="none"/><path d="M84 86 l14 12 l-14 12" style="stroke:var(--iris)" stroke-width="3"/><path d="M110 112 h40" stroke-width="3"/><path class="thin" d="M84 134h120M84 148h80" style="opacity:.6"/></svg></div>
+        <div class="txt">
+          <span class="meta">Engineering Computation · CMU</span>
+          <h3>Engineering computation project</h3>
+          <p>Programming project from the course.</p>
+          <span class="draft-note">Placeholder: title, d
+    </div>
+    <div class="more-row"><button class="btn ghost" id="moreBtn" hidden>Show all projects</button></div>and photo to come</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section class="band alt" id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <h2><span class="spark"></span>Experience</h2>
+        <p>From production humanoids to robot learning research.</p>
+      </div>
+      <a href="resume.html" class="btn ghost">Full resume →</a>
+    </div>
+
+    <div class="exp">
+      <div class="timeline reveal">
+        <div class="item now">
+          <div class="when">Jan 2026 – present · Pittsburgh</div>
+          <h3>Graduate Research Student</h3>
+          <div class="org">Robotic Caregiving and Human Interaction Lab, Carnegie Mellon</div>
+          <ul>
+            <li>Hierarchical VLM + π0.5 control for assistive manipulation.</li>
+            <li>Teleoperation rigs, data pipelines and a mock-shelf testbed.</li>
+            <li>VLM grasp-reasoning benchmark; human-in-the-loop imitation learning.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="when">Sep 2022 – Jul 2025 · Hong Kong</div>
+          <h3>Humanoid Robotics Developer</h3>
+          <div class="org">Hanson Robotics</div>
+          <ul>
+            <li>Facial actuation systems for Sophia, Grace and Mika.</li>
+            <li>~60% higher head-production throughput; standardized QC and docs.</li>
+            <li>Fixed mechanical-electrical integration issues at deployments, and ran on-site support for showcases in Hong Kong and Shenzhen.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="when">Dec 2020 – Apr 2022 · Hong Kong</div>
+          <h3>Mechanical Design Research Fellow</h3>
+          <div class="org">Hanson Robotics</div>
+          <ul>
+            <li>Arm components in SolidWorks, validated by structural and material testing.</li>
+            <li>Skull assemblies, silicone skin fabrication and a chest camera module.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="side">
+        <div class="panel reveal">
+          <h3>Toolbox</h3>
+          <h4>Robotics &amp; ML</h4>
+          <div class="chips"><span class="chip">ROS / ROS2</span><span class="chip">MuJoCo</span><span class="chip">PyTorch</span><span class="chip">LoRA fine-tuning</span><span class="chip">Imitation learning</span><span class="chip">State-space &amp; PID control</span></div>
+          <h4>Programming &amp; CAD</h4>
+          <div class="chips"><span class="chip">Python</span><span class="chip">C++</span><span class="chip">MATLAB</span><span class="chip">Git</span><span class="chip">SolidWorks</span><span class="chip">Fusion 360</span><span class="chip">OnShape</span><span class="chip">KiCAD</span><span class="chip">Ansys FEA</span></div>
+          <h4>Hardware &amp; fabrication</h4>
+          <div class="chips"><span class="chip">3D printing</span><span class="chip">Soldering</span><span class="chip">Laser cutting</span><span class="chip">Silicone casting</span><span class="chip">Mill &amp; lathe</span><span class="chip">Circuit analysis</span></div>
+        </div>
+        <div class="panel reveal">
+          <h3>Teaching at CMU</h3>
+          <ul class="teach">
+            <li><div><b>24-780 · Engineering Computation</b><small>Teaching assistant</small><em class="ph">What you did: office hours, recitations, grading, class size</em></div><span>Fall 2026</span></li>
+            <li><div><b>24-694 · Creativity and Its Practice</b><small>Teaching assistant</small><em class="ph">What you did: office hours, recitations, grading, class size</em></div><span>Spring 2026</span></li>
+            <li><div><b>24-679 · Designing and Deploying AI/ML Systems</b><small>Grader</small><em class="ph">What you did: grading, class size</em></div><span>Fall 2025</span></li>
+          </ul>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BEYOND THE LAB ================= -->
+<section class="band" id="beyond">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <h2><span class="spark"></span>Beyond the lab</h2>
+        <p>What I'm part of at CMU outside research and classes.</p>
+      </div>
+    </div>
+    <div class="beyond">
+      <article class="b-card reveal">
+        <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></div>
+        <div>
+          <span class="meta">Indian classical dance team · Captain, campus team</span>
+          <h3>CMU Abhinaya</h3>
+          <p>Captain of the campus team. Abhinaya has two sides, a campus team and a competition team.</p>
+          <em class="ph">Add: what you lead as captain (practices, choreography, shows)</em>
+        </div>
+      </article>
+      <article class="b-card reveal">
+        <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5"/></svg></div>
+        <div>
+          <span class="meta">Carnegie Mellon · Mechanical Engineering</span>
+          <h3>Student ambassador, MechE department</h3>
+          <p>Liaison between the department, its students and other campus student organizations. I bring student suggestions to the Graduate Education Council, and turn student feedback into projects.</p>
+          <ul class="b-list">
+            <li>Office hours, study sessions and feedback sessions</li>
+            <li>A weekly newsletter for MechE students</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="band alt" id="contact">
+  <div class="wrap contact">
+    <div class="reveal">
+      <h2><span class="spark"></span>Get in touch</h2>
+      <p class="lede">I'm open to robotics, manipulation and controls roles. If you're working on something in that space, I'd love to hear about it.</p>
+      <ul class="reach">
+        <li><a href="mailto:npant2@andrew.cmu.edu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>npant2@andrew.cmu.edu</a></li>
+        <li><a href="https://www.linkedin.com/in/niharika-pant/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4V9.5Z"/></svg>linkedin.com/in/niharika-pant</a></li>
+        <li><a href="https://github.com/niharika-1340" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>github.com/niharika-1340</a></li>
+        <li><a href="resume.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>Resume</a></li>
+      </ul>
+    </div>
+
+    <form class="msg reveal" id="msgForm">
+      <div class="row">
+        <label>Name<input id="fName" name="name" required autocomplete="name"></label>
+        <label>Email<input id="fEmail" name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <label>Message<textarea id="fMsg" name="message" required></textarea></label>
+      <button class="btn solid" type="submit" style="justify-self:start">Send message →</button>
+      <p class="note" id="fNote">This opens your email app with the message filled in, addressed to npant2@andrew.cmu.edu.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Niharika Pant · Pittsburgh, PA</span>
+    <a href="#home">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
