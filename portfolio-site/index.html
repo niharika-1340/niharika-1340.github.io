@@ -38,12 +38,12 @@
   <div class="wrap">
     <div>
       <h1 class="hello">Hi, I'm <span class="name">Niharika</span></h1>
+      <p class="tagline">I build robots that work alongside people.</p>
       <p class="role">I'm <span id="article">an</span> <b id="role">assistive robotics researcher</b><span class="caret" aria-hidden="true"></span></p>
       <p class="bio">
-        Graduate researcher in CMU's <strong>Robotic Caregiving and Human Interaction Lab</strong>, building
-        assistive robots that can help people with everyday manipulation, like picking groceries off a shelf
-        with a wheelchair-mounted arm. Before CMU I spent four and a half years at
-        <strong>Hanson Robotics</strong>, engineering the faces of humanoids like Sophia, Grace and Mika.
+        Mechanical engineer and roboticist working on assistive manipulation, with experience in humanoid
+        hardware, robot learning, and taking designs from CAD to the real world. My work spans
+        silicone-skinned humanoid faces to wheelchair-mounted arms that aim to help people with everyday tasks.
       </p>
       <ul class="edu">
         <li><span>Master's</span>Carnegie Mellon University · MS Mechanical Engineering, Research (2027)</li>
@@ -91,7 +91,6 @@
         </svg>
         <img src="assets/img/headshot.jpg" alt="Niharika Pant" onerror="this.remove()">
       </div>
-      <div class="tag"><b><i></i>RCHI Lab</b>Carnegie Mellon University</div>
     </div>
   </div>
 </section>
@@ -105,7 +104,7 @@
         <p>What I'm working on now at the Robotic Caregiving and Human Interaction Lab, advised by Prof. Zackory Erickson and Prof. Aviral Kumar.</p>
       </div>
     </div>
-    <article class="slide feature reveal">
+    <article class="slide feature research-card reveal">
         <div class="media">
           <svg class="ill" viewBox="0 0 400 320" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
             <rect class="f-bg" x="0" y="0" width="400" height="320" stroke="none"/>
@@ -129,15 +128,10 @@
         </div>
         <div class="body">
           <span class="kicker">Assistive manipulation · Jan 2026 – present</span>
-          <h3>Hierarchical control for a wheelchair-mounted arm</h3>
-          <p>A two-level system for assistive grasping: a high-level vision-language model chooses the grasp strategy, and a low-level policy, fine-tuned from π0.5 on top of an ACT baseline, moves the arm.</p>
-          <ul>
-            <li>Built and configured teleoperated rigs, including wheelchair-mounted manipulators, for data collection and policy evaluation.</li>
-            <li>Designed standardized data-collection pipelines and a physical mock-shelf testbed for validating grasp strategies.</li>
-            <li>Compared camera rig configurations to isolate their effect on policy failure modes.</li>
-            <li>Benchmarking general-purpose VLMs (GPT, Claude, Gemini) on grasp reasoning over shelf imagery, and training human-in-the-loop imitation learning policies building on RaC and HG-DAgger.</li>
-          </ul>
+          <h3><a class="card-link" href="projects/wheelchair-arm.html">Hierarchical control for a wheelchair-mounted arm</a></h3>
+          <p>A two-level control system for a wheelchair-mounted Kinova Gen3 arm that picks groceries off a shelf. A vision-language model reasons about how to grasp each item, and a low-level policy, fine-tuned from π0.5, moves the arm. I built the teleoperation rigs, data pipelines and mock grocery-shelf testbed behind it, and I'm benchmarking how well general-purpose VLMs reason about grasps.</p>
           <div class="chips"><span class="chip">π0.5</span><span class="chip">ACT</span><span class="chip">Teleoperation</span><span class="chip">Imitation learning</span><span class="chip">VLMs</span></div>
+          <span class="more">Read more →</span>
         </div>
       </article>
   </div>
@@ -149,7 +143,6 @@
     <div class="sec-head reveal">
       <div>
         <h2><span class="spark"></span>Projects</h2>
-        <p>Research, industry, coursework and team builds, from a robot-learning paper to humanoid faces and a lunar rover.</p>
       </div>
       <div class="filters" id="filters" role="group" aria-label="Filter projects by skill"></div>
     </div>
@@ -172,9 +165,10 @@
         </div>
         <div class="txt">
           <span class="meta">Publication · RL4VLA Workshop, RSS 2026</span>
-          <h3>Adaptation of Generalist Robot Policies with Minimal Data</h3>
-          <p>S. Kowshik, S. Venkataraman, L. Wang, <b>N. Pant</b>, M. Simchowitz, A. Kumar. Adapting generalist robot policies to new settings with only a small amount of data.</p>
+          <h3><a class="card-link" href="projects/adaptation-of-generalist-robot-policies-with-minimal-data.html">Adaptation of Generalist Robot Policies with Minimal Data</a></h3>
+          <p>Teaching generalist robot policies new tricks when data is scarce. RSS 2026 workshop paper.</p>
           <div class="chips"><span class="chip">VLA policies</span><span class="chip">Fine-tuning</span><span class="chip">LoRA</span></div>
+          <span class="more">Read more →</span>
         </div>
       </article>
 
@@ -192,9 +186,10 @@
         </div>
         <div class="txt">
           <span class="meta">Hanson Robotics · 2022 – 2025</span>
-          <h3>Expressive humanoid faces</h3>
-          <p>Engineered actuated facial systems with proprietary silicone skins for robots including Sophia, Grace and Mika, defining range-of-motion limits, multi-servo coordination and viseme calibration.</p>
+          <h3><a class="card-link" href="projects/expressive-humanoid-faces.html">Expressive humanoid faces</a></h3>
+          <p>Engineering the expressive faces of humanoid robots Sophia, Grace and Mika.</p>
           <div class="chips"><span class="chip">Servos</span><span class="chip">Silicone casting</span><span class="chip">Calibration</span></div>
+          <span class="more">Read more →</span>
         </div>
       </article>
 
@@ -213,9 +208,10 @@
         </div>
         <div class="txt">
           <span class="meta">CMU Lunabotics · Team Moon Miners</span>
-          <h3>Track mobility for a lunar excavation rover</h3>
-          <p>Designed and prototyped a track drive from sheet metal, COTS parts and 3D-printed tracks and sprockets, plus test rigs for traction, slip, drawbar pull and payload. The team won Best Presentation and Demonstration.</p>
+          <h3><a class="card-link" href="projects/track-mobility-for-a-lunar-excavation-rover.html">Track mobility for a lunar excavation rover</a></h3>
+          <p>A tracked drive for a lunar excavation rover, built and tested in-house. Best Presentation & Demonstration award.</p>
           <div class="chips"><span class="chip">Mobility</span><span class="chip">Test rigs</span><span class="chip">Sheet metal</span></div>
+          <span class="more">Read more →</span>
         </div>
       </article>
 
@@ -235,9 +231,10 @@
         </div>
         <div class="txt">
           <span class="meta">Hanson Robotics · 2020 – 2022</span>
-          <h3>Chest camera module and humanoid skulls</h3>
-          <p>Prototyped a chest-mounted camera module to widen a humanoid's visual coverage, optimized skull assemblies, and designed and validated robotic arm components in SolidWorks.</p>
+          <h3><a class="card-link" href="projects/chest-camera-module-and-humanoid-skulls.html">Chest camera module and humanoid skulls</a></h3>
+          <p>Giving a humanoid a wider field of view with a chest-mounted camera, plus redesigned skulls.</p>
           <div class="chips"><span class="chip">SolidWorks</span><span class="chip">Prototyping</span><span class="chip">Material testing</span></div>
+          <span class="more">Read more →</span>
         </div>
       </article>
 
@@ -257,9 +254,10 @@
         </div>
         <div class="txt">
           <span class="meta">Aarhus University · Overseas research intern</span>
-          <h3>Harmonic drives and a ROS digital twin</h3>
-          <p>Studied harmonic drive mechanisms for robotic arm actuation under Prof. Xuping Zhang, and co-developed a ROS-based digital twin for object manipulation and bottleneck analysis.</p>
+          <h3><a class="card-link" href="projects/harmonic-drives-and-a-ros-digital-twin.html">Harmonic drives and a ROS digital twin</a></h3>
+          <p>Harmonic drives for robot arm actuation, and a ROS digital twin to test manipulation.</p>
           <div class="chips"><span class="chip">ROS</span><span class="chip">Actuation</span><span class="chip">Digital twin</span></div>
+          <span class="more">Read more →</span>
         </div>
       </article>
 
@@ -279,9 +277,10 @@
         </div>
         <div class="txt">
           <span class="meta">Hanson Robotics · Production</span>
-          <h3>Head production and calibration workflow</h3>
-          <p>Reworked how humanoid heads were built and calibrated, raising throughput by about 60% and making QC more consistent, and wrote the assembly, calibration and test docs used to train engineers and technicians.</p>
+          <h3><a class="card-link" href="projects/head-production-and-calibration-workflow.html">Head production and calibration workflow</a></h3>
+          <p>Rethinking how humanoid heads are built and calibrated, for about 60% more throughput.</p>
           <div class="chips"><span class="chip">QC protocols</span><span class="chip">Documentation</span><span class="chip">Failure analysis</span></div>
+          <span class="more">Read more →</span>
         </div>
       </article>
 
@@ -300,90 +299,99 @@
         </div>
         <div class="txt">
           <span class="meta">CityU Rocket Project Team · Design engineer</span>
-          <h3>EDF rocket subsystems</h3>
-          <p>Designed the housing, fins and landing components for an electric-ducted-fan rocket, and validated 3D-printed parts with stress, drop and strain tests to tune material and print settings.</p>
+          <h3><a class="card-link" href="projects/edf-rocket-subsystems.html">EDF rocket subsystems</a></h3>
+          <p>Housing, fins and landing gear for an electric-ducted-fan rocket, proven through stress and drop tests.</p>
           <div class="chips"><span class="chip">AutoCAD</span><span class="chip">3D printing</span><span class="chip">Testing</span></div>
+          <span class="more">Read more →</span>
         </div>
       </article>
       <article class="proj reveal draft" data-skills="planning software">
-        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><path class="thin" d="M40 40h240M40 80h240M40 120h240M40 160h240M80 20v160M120 20v160M160 20v160M200 20v160M240 20v160"/><rect class="f-ink" x="120" y="80" width="40" height="40"/><rect class="f-ink" x="200" y="40" width="40" height="40"/><path d="M60 160 L100 120 L100 60 L180 60 L180 140 L260 140 L260 40" style="stroke:var(--iris)" stroke-width="4"/><circle class="f-sea" cx="60" cy="160" r="9"/><circle class="f-pear" cx="260" cy="40" r="9"/></svg></div>
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><path class="thin" d="M40 40h240M40 80h240M40 120h240M40 160h240M80 20v160M120 20v160M160 20v160M200 20v160M240 20v160"/><rect class="f-ink" x="120" y="80" width="40" height="40"/><rect class="f-ink" x="200" y="40" width="40" height="40"/><path d="M60 160 L100 120 L100 60 L180 60 L180 140 L260 140 L260 40" style="stroke:var(--iris)" stroke-width="4"/><circle class="f-sea" cx="60" cy="160" r="9"/><circle class="f-pear" cx="260" cy="40" r="9"/></svg><img src="assets/img/robot-planning-project.jpg" alt="" onerror="this.remove()"></div>
         <div class="txt">
           <span class="meta">Robot Planning · CMU</span>
-          <h3>Robot planning project</h3>
+          <h3><a class="card-link" href="projects/robot-planning-project.html">Robot planning project</a></h3>
           <p>Course project on motion planning.</p>
           <span class="draft-note">Placeholder: title, description and photo to come</span>
+          <span class="more">Read more →</span>
         </div>
       </article>
 
       <article class="proj reveal draft" data-skills="electronics">
-        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><rect class="f-sea" x="70" y="50" width="180" height="100" rx="8"/><rect class="f-ink" x="140" y="80" width="40" height="40" rx="3"/><path d="M70 70h-30M70 100h-30M70 130h-30M250 70h30M250 100h30M250 130h30"/><circle class="f-pear" cx="98" cy="78" r="8"/><circle class="f-iris" cx="222" cy="122" r="8"/><path d="M98 78 v40 h42 M180 100 h42 v22" stroke-width="2"/></svg></div>
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><rect class="f-sea" x="70" y="50" width="180" height="100" rx="8"/><rect class="f-ink" x="140" y="80" width="40" height="40" rx="3"/><path d="M70 70h-30M70 100h-30M70 130h-30M250 70h30M250 100h30M250 130h30"/><circle class="f-pear" cx="98" cy="78" r="8"/><circle class="f-iris" cx="222" cy="122" r="8"/><path d="M98 78 v40 h42 M180 100 h42 v22" stroke-width="2"/></svg><img src="assets/img/mechatronics-lab-1.jpg" alt="" onerror="this.remove()"></div>
         <div class="txt">
           <span class="meta">Advanced Mechatronic Design · CMU</span>
-          <h3>Mechatronics lab 1</h3>
+          <h3><a class="card-link" href="projects/mechatronics-lab-1.html">Mechatronics lab 1</a></h3>
           <p>Hands-on lab build for the mechatronics course.</p>
           <span class="draft-note">Placeholder: title, description and photo to come</span>
+          <span class="more">Read more →</span>
         </div>
       </article>
 
       <article class="proj reveal draft" data-skills="electronics">
-        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><rect class="f-sea" x="70" y="50" width="180" height="100" rx="8"/><rect class="f-ink" x="140" y="80" width="40" height="40" rx="3"/><path d="M70 70h-30M70 100h-30M70 130h-30M250 70h30M250 100h30M250 130h30"/><circle class="f-pear" cx="98" cy="78" r="8"/><circle class="f-iris" cx="222" cy="122" r="8"/><path d="M98 78 v40 h42 M180 100 h42 v22" stroke-width="2"/></svg></div>
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><rect class="f-sea" x="70" y="50" width="180" height="100" rx="8"/><rect class="f-ink" x="140" y="80" width="40" height="40" rx="3"/><path d="M70 70h-30M70 100h-30M70 130h-30M250 70h30M250 100h30M250 130h30"/><circle class="f-pear" cx="98" cy="78" r="8"/><circle class="f-iris" cx="222" cy="122" r="8"/><path d="M98 78 v40 h42 M180 100 h42 v22" stroke-width="2"/></svg><img src="assets/img/mechatronics-lab-2.jpg" alt="" onerror="this.remove()"></div>
         <div class="txt">
           <span class="meta">Advanced Mechatronic Design · CMU</span>
-          <h3>Mechatronics lab 2</h3>
+          <h3><a class="card-link" href="projects/mechatronics-lab-2.html">Mechatronics lab 2</a></h3>
           <p>Hands-on lab build for the mechatronics course.</p>
           <span class="draft-note">Placeholder: title, description and photo to come</span>
+          <span class="more">Read more →</span>
         </div>
       </article>
 
       <article class="proj reveal draft" data-skills="electronics mech">
-        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><rect class="f-sea" x="70" y="50" width="180" height="100" rx="8"/><rect class="f-ink" x="140" y="80" width="40" height="40" rx="3"/><path d="M70 70h-30M70 100h-30M70 130h-30M250 70h30M250 100h30M250 130h30"/><circle class="f-pear" cx="98" cy="78" r="8"/><circle class="f-iris" cx="222" cy="122" r="8"/><path d="M98 78 v40 h42 M180 100 h42 v22" stroke-width="2"/></svg></div>
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><rect class="f-sea" x="70" y="50" width="180" height="100" rx="8"/><rect class="f-ink" x="140" y="80" width="40" height="40" rx="3"/><path d="M70 70h-30M70 100h-30M70 130h-30M250 70h30M250 100h30M250 130h30"/><circle class="f-pear" cx="98" cy="78" r="8"/><circle class="f-iris" cx="222" cy="122" r="8"/><path d="M98 78 v40 h42 M180 100 h42 v22" stroke-width="2"/></svg><img src="assets/img/mechatronics-final-project.jpg" alt="" onerror="this.remove()"></div>
         <div class="txt">
           <span class="meta">Advanced Mechatronic Design · CMU · Team</span>
-          <h3>Mechatronics final project</h3>
+          <h3><a class="card-link" href="projects/mechatronics-final-project.html">Mechatronics final project</a></h3>
           <p>Semester-long group build for the mechatronics course.</p>
           <span class="draft-note">Placeholder: title, description and photo to come</span>
+          <span class="more">Read more →</span>
         </div>
       </article>
 
       <article class="proj reveal draft" data-skills="controls">
-        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><path d="M40 160 h250 M40 160 V30"/><path class="dash" d="M40 80 h250"/><path d="M40 160 C 70 160, 80 40, 110 50 S 150 100, 170 82 S 220 76, 290 80" style="stroke:var(--iris)" stroke-width="3"/><circle class="f-pear" cx="110" cy="50" r="6"/><rect class="f-card" x="200" y="110" width="80" height="36" rx="8"/><text x="240" y="133" text-anchor="middle" style="font:600 13px Helvetica Neue,Helvetica,Arial,sans-serif;fill:var(--ink);stroke:none">ẋ = Ax + Bu</text></svg></div>
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><path d="M40 160 h250 M40 160 V30"/><path class="dash" d="M40 80 h250"/><path d="M40 160 C 70 160, 80 40, 110 50 S 150 100, 170 82 S 220 76, 290 80" style="stroke:var(--iris)" stroke-width="3"/><circle class="f-pear" cx="110" cy="50" r="6"/><rect class="f-card" x="200" y="110" width="80" height="36" rx="8"/><text x="240" y="133" text-anchor="middle" style="font:600 13px Helvetica Neue,Helvetica,Arial,sans-serif;fill:var(--ink);stroke:none">ẋ = Ax + Bu</text></svg><img src="assets/img/control-project-1.jpg" alt="" onerror="this.remove()"></div>
         <div class="txt">
           <span class="meta">Modern Control Theory · CMU</span>
-          <h3>Control project 1</h3>
+          <h3><a class="card-link" href="projects/control-project-1.html">Control project 1</a></h3>
           <p>Controller design and analysis project.</p>
           <span class="draft-note">Placeholder: title, description and photo to come</span>
+          <span class="more">Read more →</span>
         </div>
       </article>
 
       <article class="proj reveal draft" data-skills="controls">
-        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><path d="M40 160 h250 M40 160 V30"/><path class="dash" d="M40 80 h250"/><path d="M40 160 C 70 160, 80 40, 110 50 S 150 100, 170 82 S 220 76, 290 80" style="stroke:var(--iris)" stroke-width="3"/><circle class="f-pear" cx="110" cy="50" r="6"/><rect class="f-card" x="200" y="110" width="80" height="36" rx="8"/><text x="240" y="133" text-anchor="middle" style="font:600 13px Helvetica Neue,Helvetica,Arial,sans-serif;fill:var(--ink);stroke:none">ẋ = Ax + Bu</text></svg></div>
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><path d="M40 160 h250 M40 160 V30"/><path class="dash" d="M40 80 h250"/><path d="M40 160 C 70 160, 80 40, 110 50 S 150 100, 170 82 S 220 76, 290 80" style="stroke:var(--iris)" stroke-width="3"/><circle class="f-pear" cx="110" cy="50" r="6"/><rect class="f-card" x="200" y="110" width="80" height="36" rx="8"/><text x="240" y="133" text-anchor="middle" style="font:600 13px Helvetica Neue,Helvetica,Arial,sans-serif;fill:var(--ink);stroke:none">ẋ = Ax + Bu</text></svg><img src="assets/img/control-project-2.jpg" alt="" onerror="this.remove()"></div>
         <div class="txt">
           <span class="meta">Modern Control Theory · CMU</span>
-          <h3>Control project 2</h3>
+          <h3><a class="card-link" href="projects/control-project-2.html">Control project 2</a></h3>
           <p>Controller design and analysis project.</p>
           <span class="draft-note">Placeholder: title, description and photo to come</span>
+          <span class="more">Read more →</span>
         </div>
       </article>
 
       <article class="proj reveal draft" data-skills="controls">
-        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><path d="M40 160 h250 M40 160 V30"/><path class="dash" d="M40 80 h250"/><path d="M40 160 C 70 160, 80 40, 110 50 S 150 100, 170 82 S 220 76, 290 80" style="stroke:var(--iris)" stroke-width="3"/><circle class="f-pear" cx="110" cy="50" r="6"/><rect class="f-card" x="200" y="110" width="80" height="36" rx="8"/><text x="240" y="133" text-anchor="middle" style="font:600 13px Helvetica Neue,Helvetica,Arial,sans-serif;fill:var(--ink);stroke:none">ẋ = Ax + Bu</text></svg></div>
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><path d="M40 160 h250 M40 160 V30"/><path class="dash" d="M40 80 h250"/><path d="M40 160 C 70 160, 80 40, 110 50 S 150 100, 170 82 S 220 76, 290 80" style="stroke:var(--iris)" stroke-width="3"/><circle class="f-pear" cx="110" cy="50" r="6"/><rect class="f-card" x="200" y="110" width="80" height="36" rx="8"/><text x="240" y="133" text-anchor="middle" style="font:600 13px Helvetica Neue,Helvetica,Arial,sans-serif;fill:var(--ink);stroke:none">ẋ = Ax + Bu</text></svg><img src="assets/img/control-project-3.jpg" alt="" onerror="this.remove()"></div>
         <div class="txt">
           <span class="meta">Modern Control Theory · CMU</span>
-          <h3>Control project 3</h3>
+          <h3><a class="card-link" href="projects/control-project-3.html">Control project 3</a></h3>
           <p>Controller design and analysis project.</p>
           <span class="draft-note">Placeholder: title, description and photo to come</span>
+          <span class="more">Read more →</span>
         </div>
       </article>
 
       <article class="proj reveal draft" data-skills="software">
-        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><rect class="f-card" x="60" y="36" width="200" height="130" rx="10"/><path d="M60 60h200"/><circle class="f-iris" cx="76" cy="48" r="4" stroke="none"/><circle class="f-pear" cx="90" cy="48" r="4" stroke="none"/><circle class="f-sea" cx="104" cy="48" r="4" stroke="none"/><path d="M84 86 l14 12 l-14 12" style="stroke:var(--iris)" stroke-width="3"/><path d="M110 112 h40" stroke-width="3"/><path class="thin" d="M84 134h120M84 148h80" style="opacity:.6"/></svg></div>
+        <div class="thumb"><svg class="ill" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="f-bg" width="320" height="200" stroke="none"/><rect class="f-card" x="60" y="36" width="200" height="130" rx="10"/><path d="M60 60h200"/><circle class="f-iris" cx="76" cy="48" r="4" stroke="none"/><circle class="f-pear" cx="90" cy="48" r="4" stroke="none"/><circle class="f-sea" cx="104" cy="48" r="4" stroke="none"/><path d="M84 86 l14 12 l-14 12" style="stroke:var(--iris)" stroke-width="3"/><path d="M110 112 h40" stroke-width="3"/><path class="thin" d="M84 134h120M84 148h80" style="opacity:.6"/></svg><img src="assets/img/engineering-computation-project.jpg" alt="" onerror="this.remove()"></div>
         <div class="txt">
           <span class="meta">Engineering Computation · CMU</span>
-          <h3>Engineering computation project</h3>
+          <h3><a class="card-link" href="projects/engineering-computation-project.html">Engineering computation project</a></h3>
           <p>Programming project from the course.</p>
           <span class="draft-note">Placeholder: title, d
     </div>
     <div class="more-row"><button class="btn ghost" id="moreBtn" hidden>Show all projects</button></div>and photo to come</span>
+          <span class="more">Read more →</span>
         </div>
       </article>
 
@@ -397,7 +405,6 @@
     <div class="sec-head reveal">
       <div>
         <h2><span class="spark"></span>Experience</h2>
-        <p>From production humanoids to robot learning research.</p>
       </div>
       <a href="resume.html" class="btn ghost">Full resume →</a>
     </div>
@@ -448,9 +455,9 @@
         <div class="panel reveal">
           <h3>Teaching at CMU</h3>
           <ul class="teach">
-            <li><div><b>24-780 · Engineering Computation</b><small>Teaching assistant</small><em class="ph">What you did: office hours, recitations, grading, class size</em></div><span>Fall 2026</span></li>
-            <li><div><b>24-694 · Creativity and Its Practice</b><small>Teaching assistant</small><em class="ph">What you did: office hours, recitations, grading, class size</em></div><span>Spring 2026</span></li>
-            <li><div><b>24-679 · Designing and Deploying AI/ML Systems</b><small>Grader</small><em class="ph">What you did: grading, class size</em></div><span>Fall 2025</span></li>
+            <li><div><b>24-780 · Engineering Computation</b><small>Teaching assistant</small></div><span>Fall 2026</span><p class="t-what">Held office hours and made study material and worksheets for them; graded assignments and gave feedback on individual and final projects.</p></li>
+            <li><div><b>24-694 · Creativity and Its Practice</b><small>Teaching assistant</small></div><span>Spring 2026</span><p class="t-what">Held office hours; graded assignments and presentations; set and graded the midterm and final exams.</p></li>
+            <li><div><b>24-679 · Designing and Deploying AI/ML Systems</b><small>Grader</small></div><span>Fall 2025</span><p class="t-what">Graded weekly assignments and gave feedback on projects.</p></li>
           </ul>
         </div>
       </div>
@@ -475,7 +482,6 @@
           <span class="meta">Indian classical dance team · Captain, campus team</span>
           <h3>CMU Abhinaya</h3>
           <p>Captain of the campus team. Abhinaya has two sides, a campus team and a competition team.</p>
-          <em class="ph">Add: what you lead as captain (practices, choreography, shows)</em>
         </div>
       </article>
       <article class="b-card reveal">

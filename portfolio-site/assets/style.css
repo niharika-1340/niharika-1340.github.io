@@ -42,7 +42,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -.025e
 h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); }
 h3 { font-size: 1.25rem; }
 
-.wrap { max-width: var(--wide); margin: 0 auto; padding: 0 max(5vw, 18px); }
+.wrap { max-width: var(--wide); margin: 0 auto; padding: 0 clamp(18px, 5vw, 64px); }
 section.band { padding: clamp(64px, 9vw, 112px) 0; }
 section.alt { background: var(--bg-2); }
 
@@ -299,3 +299,81 @@ footer a:hover { color: var(--iris); }
 /* research image box: a deeper beige (navy at night) so it stands apart from the section and the card */
 .slide .media { --media: light-dark(#ebe5c3, #15162f); background: var(--media); }
 .slide .media .ill .f-bg { fill: var(--media); }
+
+/* ---------- hero tagline ---------- */
+.tagline { font-family: var(--serif); font-size: clamp(1.45rem, 2.7vw, 2.05rem); font-weight: 600; letter-spacing: -.02em; line-height: 1.2; margin: 20px 0 0; text-wrap: balance; }
+.tagline + .role { font-size: clamp(1.05rem, 1.7vw, 1.25rem); margin: 10px 0 18px; }
+
+/* ---------- smaller hero graphic, one-line tagline ---------- */
+@media (min-width: 761px) { .hero .wrap { grid-template-columns: minmax(0, 1.55fr) minmax(0, .75fr); } }
+.portrait { width: min(100%, 330px); }
+.portrait .tag { right: -10%; bottom: 4%; }
+@media (min-width: 761px) { .tagline { white-space: nowrap; font-size: clamp(1.3rem, 2.45vw, 1.85rem); } }
+@media (max-width: 760px) { .portrait { width: min(58vw, 230px); } .portrait .tag { right: -18%; } }
+
+/* ---------- clickable project cards ---------- */
+.proj { position: relative; }
+.card-link { color: inherit; }
+.card-link::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+.card-link:focus-visible { outline: none; }
+.proj:has(.card-link:focus-visible) { outline: 2px solid var(--iris); outline-offset: 3px; }
+.proj .more { font-size: .85rem; font-weight: 600; color: var(--iris); margin-top: 10px; transition: transform .2s; }
+.proj:hover .more { transform: translateX(4px); }
+
+/* ---------- project detail page ---------- */
+.p-head { padding-bottom: 28px; }
+.p-head .wrap { max-width: 900px; }
+.back { display: inline-block; font-size: .92rem; color: var(--dim); margin-bottom: 22px; }
+.back:hover { color: var(--iris); }
+.p-head .meta { display: block; font-size: .88rem; color: var(--iris); font-weight: 600; margin-bottom: 10px; }
+.p-head h1 { font-size: clamp(2rem, 4.6vw, 3.1rem); letter-spacing: -.03em; }
+.p-head .lead { font-size: 1.12rem; color: var(--dim); max-width: 64ch; margin: 16px 0 18px; }
+.p-head .lead b { color: var(--ink); }
+.skills-line { font-size: .85rem; color: var(--dim); margin: 12px 0 0; }
+.p-cover { position: relative; max-width: 900px; margin: 0 auto; aspect-ratio: 16 / 8; border-radius: 22px; overflow: hidden; border: 1px solid var(--line); background: var(--bg-2); }
+.p-cover svg, .p-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.p-body { padding-top: 48px; }
+.p-grid { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: clamp(28px, 5vw, 56px); max-width: 900px; }
+.p-main h2 { font-size: 1.35rem; margin: 34px 0 10px; }
+.p-main h2:first-child { margin-top: 0; }
+.p-main p { margin: 0 0 12px; color: var(--dim); max-width: 68ch; }
+.ph-block { border: 1px dashed color-mix(in srgb, var(--iris) 45%, transparent); border-radius: 12px; padding: 12px 14px; font-size: .93rem; }
+.ph-block span { display: block; font-size: .74rem; font-weight: 600; color: var(--iris); margin-bottom: 2px; }
+.p-side { align-self: start; position: sticky; top: 92px; }
+.glance { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: .9rem; }
+.glance dt { color: var(--dim); }
+.glance dd { margin: 0; }
+.ph-inline { color: var(--iris); font-style: italic; }
+.gallery:not(:has(figure)) { display: none; }
+.g-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; margin-top: 20px; }
+.g-grid figure { margin: 0; border-radius: 14px; overflow: hidden; background: var(--card); border: 1px solid var(--line); }
+.g-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.g-grid figcaption { font-size: .85rem; color: var(--dim); padding: 10px 12px; }
+.g-grid figcaption:empty { display: none; }
+.p-next .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 900px; }
+.pn { display: grid; gap: 4px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); transition: border-color .2s, transform .2s; }
+.pn:hover { border-color: var(--iris); transform: translateY(-2px); }
+.pn span { font-size: .82rem; color: var(--iris); font-weight: 600; }
+.pn b { font-weight: 600; }
+.pn.right { text-align: right; }
+@media (max-width: 760px) {
+  .p-grid { grid-template-columns: 1fr; }
+  .p-side { position: static; order: -1; }
+  .p-cover { aspect-ratio: 16 / 10; border-radius: 16px; }
+  .p-next .wrap { grid-template-columns: 1fr; }
+  .pn.right { text-align: left; }
+}
+
+/* ---------- research card (clickable, like project cards) ---------- */
+.research-card { position: relative; transition: transform .25s, box-shadow .25s, border-color .25s; }
+.research-card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--iris-fill) 60%, transparent); box-shadow: 0 24px 40px -28px rgba(20,22,46,.5); }
+.research-card .body p { font-size: 1rem; line-height: 1.65; }
+.research-card .chips { margin-top: 4px; padding-top: 0; }
+.research-card .more { font-size: .88rem; font-weight: 600; color: var(--iris); transition: transform .2s; }
+.research-card:hover .more { transform: translateX(4px); }
+.research-card:has(.card-link:focus-visible) { outline: 2px solid var(--iris); outline-offset: 3px; }
+.research-card .media { min-height: 300px; }
+.p-list { margin: 0 0 12px; padding-left: 20px; color: var(--dim); display: grid; gap: 6px; max-width: 68ch; }
+.teach .t-what { margin: 4px 0 0; font-size: .86rem; color: var(--dim); line-height: 1.5; }
+.teach li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 12px; }
+.teach li .t-what { grid-column: 1 / -1; }

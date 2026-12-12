@@ -11,6 +11,7 @@ resume.pdf        your resume (replace any time; links update automatically)
 assets/style.css  all styling (colours/fonts are variables at the top)
 assets/main.js    nav highlight, mobile menu, typed role line, research carousel, contact form
 assets/img/       drop your photos here (see below)
+projects/         one page per project (e.g. projects/edf-rocket-subsystems.html)
 ```
 
 ## Adding photos
@@ -31,6 +32,17 @@ name exists in `assets/img/`. Just add the file and it appears:
 | `rocket.jpg` | Project: EDF rocket |
 
 Keep images under ~400 KB each (1200 px wide is plenty).
+
+## Project pages
+Every card on the home page opens its own page in `projects/`. Each page has:
+Overview, The problem, My role, What I built, Results, What I learned, an
+"At a glance" box, a gallery, and Previous/Next links.
+
+- Replace each dashed "To write" box with real paragraphs (`<p>...</p>`).
+- Cover image: `assets/img/<name>.jpg` (the file name is in a comment above the cover).
+- Gallery: `assets/img/<page-name>-1.jpg`, `-2.jpg`, `-3.jpg`. The gallery stays
+  hidden until at least one exists; add a caption inside `<figcaption>`.
+- Not every section has to stay: delete any that don't fit the project.
 
 ## Editing content
 - Rotating role words in the hero: the `roles` list near the top of `assets/main.js`.
